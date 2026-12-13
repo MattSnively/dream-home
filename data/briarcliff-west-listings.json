@@ -7,11 +7,11 @@
       "county": "Clay",
       "countyFips": "047",
       "createdDate": "2023-07-20T00:00:00.000Z",
-      "daysOnMarket": 43,
+      "daysOnMarket": 44,
       "formattedAddress": "1200 Nw 43rd Ter, Kansas City, MO 64116",
       "history": {
         "2026-10-30": {
-          "daysOnMarket": 43,
+          "daysOnMarket": 44,
           "event": "Sale Listing",
           "listedDate": "2026-10-30T00:00:00.000Z",
           "listingType": "Standard",
@@ -23,7 +23,7 @@
         "fee": 100
       },
       "id": "1200-Nw-43rd-Ter,-Kansas-City,-MO-64116",
-      "lastSeenDate": "2026-12-11T07:44:17.082Z",
+      "lastSeenDate": "2026-12-12T07:58:17.696Z",
       "latitude": 39.172062,
       "listedDate": "2026-10-30T00:00:00.000Z",
       "listingAgent": {
@@ -59,11 +59,11 @@
       "county": "Clay",
       "countyFips": "047",
       "createdDate": "2026-10-30T00:00:00.000Z",
-      "daysOnMarket": 43,
+      "daysOnMarket": 44,
       "formattedAddress": "1205 Nw 43rd Ter, Kansas City, MO 64116",
       "history": {
         "2026-10-30": {
-          "daysOnMarket": 43,
+          "daysOnMarket": 44,
           "event": "Sale Listing",
           "listedDate": "2026-10-30T00:00:00.000Z",
           "listingType": "Standard",
@@ -75,7 +75,7 @@
         "fee": 112
       },
       "id": "1205-Nw-43rd-Ter,-Kansas-City,-MO-64116",
-      "lastSeenDate": "2026-12-11T07:44:17.082Z",
+      "lastSeenDate": "2026-12-12T07:58:17.708Z",
       "latitude": 39.17115,
       "listedDate": "2026-10-30T00:00:00.000Z",
       "listingOffice": {
@@ -108,11 +108,11 @@
       "county": "Clay",
       "countyFips": "047",
       "createdDate": "2026-10-03T00:00:00.000Z",
-      "daysOnMarket": 71,
+      "daysOnMarket": 72,
       "formattedAddress": "1325 Nw 47th St, Kansas City, MO 64116",
       "history": {
         "2026-10-02": {
-          "daysOnMarket": 71,
+          "daysOnMarket": 72,
           "event": "Sale Listing",
           "listedDate": "2026-10-02T00:00:00.000Z",
           "listingType": "Standard",
@@ -124,7 +124,7 @@
         "fee": 112
       },
       "id": "1325-Nw-47th-St,-Kansas-City,-MO-64116",
-      "lastSeenDate": "2026-12-11T07:44:17.126Z",
+      "lastSeenDate": "2026-12-12T07:58:17.744Z",
       "latitude": 39.17801,
       "listedDate": "2026-10-02T00:00:00.000Z",
       "listingAgent": {
@@ -162,7 +162,7 @@
       "county": "Clay",
       "countyFips": "047",
       "createdDate": "2025-01-24T00:00:00.000Z",
-      "daysOnMarket": 49,
+      "daysOnMarket": 50,
       "formattedAddress": "217 Nw 43rd St, Kansas City, MO 64116",
       "history": {
         "2025-01-23": {
@@ -182,7 +182,7 @@
           "removedDate": "2026-07-26T00:00:00.000Z"
         },
         "2026-10-24": {
-          "daysOnMarket": 49,
+          "daysOnMarket": 50,
           "event": "Sale Listing",
           "listedDate": "2026-10-24T00:00:00.000Z",
           "listingType": "Standard",
@@ -191,7 +191,7 @@
         }
       },
       "id": "217-Nw-43rd-St,-Kansas-City,-MO-64116",
-      "lastSeenDate": "2026-12-11T07:44:17.089Z",
+      "lastSeenDate": "2026-12-12T07:58:17.708Z",
       "latitude": 39.17135,
       "listedDate": "2026-10-24T00:00:00.000Z",
       "listingAgent": {
@@ -338,7 +338,7 @@
       "county": "Clay",
       "countyFips": "047",
       "createdDate": "2024-01-17T00:00:00.000Z",
-      "daysOnMarket": 157,
+      "daysOnMarket": 158,
       "formattedAddress": "4321 Nw Briarcliff Ln, Kansas City, MO 64116",
       "history": {
         "2024-10-17": {
@@ -350,7 +350,7 @@
           "removedDate": "2025-01-10T00:00:00.000Z"
         },
         "2026-07-08": {
-          "daysOnMarket": 157,
+          "daysOnMarket": 158,
           "event": "Sale Listing",
           "listedDate": "2026-07-08T00:00:00.000Z",
           "listingType": "Standard",
@@ -362,7 +362,7 @@
         "fee": 25
       },
       "id": "4321-Nw-Briarcliff-Ln,-Kansas-City,-MO-64116",
-      "lastSeenDate": "2026-12-11T08:41:56.256Z",
+      "lastSeenDate": "2026-12-12T08:50:17.581Z",
       "latitude": 39.172516,
       "listedDate": "2026-07-08T00:00:00.000Z",
       "listingAgent": {
@@ -391,69 +391,6 @@
       "yearBuilt": 1969,
       "zipCode": "64116"
     },
-    "4408 nw normandy ln, kansas city, mo 64116": {
-      "addressLine1": "4408 Nw Normandy Ln",
-      "addressLine2": null,
-      "bathrooms": 4.5,
-      "bedrooms": 3,
-      "city": "Kansas City",
-      "county": "Clay",
-      "countyFips": "047",
-      "createdDate": "2026-08-28T00:00:00.000Z",
-      "daysOnMarket": 9,
-      "formattedAddress": "4408 Nw Normandy Ln, Kansas City, MO 64116",
-      "history": {
-        "2026-08-28": {
-          "daysOnMarket": 95,
-          "event": "Sale Listing",
-          "listedDate": "2026-08-28T00:00:00.000Z",
-          "listingType": "Standard",
-          "price": 425000,
-          "removedDate": "2026-12-01T00:00:00.000Z"
-        },
-        "2026-12-01": {
-          "daysOnMarket": 9,
-          "event": "Sale Listing",
-          "listedDate": "2026-12-01T00:00:00.000Z",
-          "listingType": "Standard",
-          "price": 405000,
-          "removedDate": null
-        }
-      },
-      "hoa": {
-        "fee": 10
-      },
-      "id": "4408-Nw-Normandy-Ln,-Kansas-City,-MO-64116",
-      "lastSeenDate": "2026-12-09T06:19:47.353Z",
-      "latitude": 39.175158,
-      "listedDate": "2026-12-01T00:00:00.000Z",
-      "listingAgent": {
-        "email": "jaylenn.wong@gmail.com",
-        "name": "Jaylenn Wong",
-        "phone": "8164668352",
-        "website": "https://livinginkansascity.com"
-      },
-      "listingOffice": {
-        "email": "info@movewithplatinum.com",
-        "name": "Platinum Realty LLC",
-        "phone": "8882200988",
-        "website": "www.movewithplatinum.com"
-      },
-      "listingType": "Standard",
-      "longitude": -94.583241,
-      "lotSize": 20473,
-      "mlsName": "Heartland",
-      "mlsNumber": "2653405",
-      "price": 405000,
-      "propertyType": "Single Family",
-      "removedDate": null,
-      "squareFootage": 3674,
-      "state": "MO",
-      "stateFips": "29",
-      "status": "Active",
-      "yearBuilt": 1981,
-      "zipCode": "64116"
-    },
     "505 nw 41st st, kansas city, mo 64116": {
       "addressLine1": "505 Nw 41st St",
       "addressLine2": null,
@@ -463,11 +400,11 @@
       "county": "Clay",
       "countyFips": "047",
       "createdDate": "2026-10-23T00:00:00.000Z",
-      "daysOnMarket": 51,
+      "daysOnMarket": 52,
       "formattedAddress": "505 Nw 41st St, Kansas City, MO 64116",
       "history": {
         "2026-10-22": {
-          "daysOnMarket": 51,
+          "daysOnMarket": 52,
           "event": "Sale Listing",
           "listedDate": "2026-10-22T00:00:00.000Z",
           "listingType": "Standard",
@@ -476,7 +413,7 @@
         }
       },
       "id": "505-Nw-41st-St,-Kansas-City,-MO-64116",
-      "lastSeenDate": "2026-12-11T07:44:17.088Z",
+      "lastSeenDate": "2026-12-12T07:58:17.694Z",
       "latitude": 39.168057,
       "listedDate": "2026-10-22T00:00:00.000Z",
       "listingAgent": {
@@ -515,11 +452,11 @@
       "county": "Clay",
       "countyFips": "047",
       "createdDate": "2026-10-18T00:00:00.000Z",
-      "daysOnMarket": 56,
+      "daysOnMarket": 57,
       "formattedAddress": "719 White Oak Ln, Gladstone, MO 64116",
       "history": {
         "2026-10-17": {
-          "daysOnMarket": 56,
+          "daysOnMarket": 57,
           "event": "Sale Listing",
           "listedDate": "2026-10-17T00:00:00.000Z",
           "listingType": "Standard",
@@ -531,7 +468,7 @@
         "fee": 42
       },
       "id": "719-White-Oak-Ln,-Gladstone,-MO-64116",
-      "lastSeenDate": "2026-12-11T07:44:17.093Z",
+      "lastSeenDate": "2026-12-12T07:58:17.687Z",
       "latitude": 39.177689,
       "listedDate": "2026-10-17T00:00:00.000Z",
       "listingAgent": {
@@ -560,5 +497,5 @@
       "zipCode": "64116"
     }
   },
-  "updated": "2026-12-12T06:26:10.822864+00:00"
+  "updated": "2026-12-13T05:07:39.969411+00:00"
 }
