@@ -9,11 +9,11 @@
       "county": "Clay",
       "countyFips": "047",
       "createdDate": "2026-12-15T00:00:00.000Z",
-      "daysOnMarket": 3,
+      "daysOnMarket": 4,
       "formattedAddress": "109 Pointe Dr, Gladstone, MO 64116",
       "history": {
         "2026-12-14": {
-          "daysOnMarket": 3,
+          "daysOnMarket": 4,
           "event": "Sale Listing",
           "listedDate": "2026-12-14T00:00:00.000Z",
           "listingType": "Standard",
@@ -25,7 +25,7 @@
         "fee": 45
       },
       "id": "109-Pointe-Dr,-Gladstone,-MO-64116",
-      "lastSeenDate": "2026-12-16T05:04:54.811Z",
+      "lastSeenDate": "2026-12-17T06:06:05.529Z",
       "latitude": 39.177272,
       "listedDate": "2026-12-14T00:00:00.000Z",
       "listingAgent": {
@@ -59,11 +59,11 @@
       "county": "Clay",
       "countyFips": "047",
       "createdDate": "2023-07-20T00:00:00.000Z",
-      "daysOnMarket": 48,
+      "daysOnMarket": 49,
       "formattedAddress": "1200 Nw 43rd Ter, Kansas City, MO 64116",
       "history": {
         "2026-10-30": {
-          "daysOnMarket": 48,
+          "daysOnMarket": 49,
           "event": "Sale Listing",
           "listedDate": "2026-10-30T00:00:00.000Z",
           "listingType": "Standard",
@@ -75,7 +75,7 @@
         "fee": 100
       },
       "id": "1200-Nw-43rd-Ter,-Kansas-City,-MO-64116",
-      "lastSeenDate": "2026-12-16T07:29:36.790Z",
+      "lastSeenDate": "2026-12-17T07:53:20.101Z",
       "latitude": 39.172062,
       "listedDate": "2026-10-30T00:00:00.000Z",
       "listingAgent": {
@@ -111,11 +111,11 @@
       "county": "Clay",
       "countyFips": "047",
       "createdDate": "2026-10-30T00:00:00.000Z",
-      "daysOnMarket": 48,
+      "daysOnMarket": 49,
       "formattedAddress": "1205 Nw 43rd Ter, Kansas City, MO 64116",
       "history": {
         "2026-10-30": {
-          "daysOnMarket": 48,
+          "daysOnMarket": 49,
           "event": "Sale Listing",
           "listedDate": "2026-10-30T00:00:00.000Z",
           "listingType": "Standard",
@@ -127,7 +127,7 @@
         "fee": 112
       },
       "id": "1205-Nw-43rd-Ter,-Kansas-City,-MO-64116",
-      "lastSeenDate": "2026-12-16T07:29:36.769Z",
+      "lastSeenDate": "2026-12-17T07:53:20.047Z",
       "latitude": 39.17115,
       "listedDate": "2026-10-30T00:00:00.000Z",
       "listingOffice": {
@@ -160,11 +160,11 @@
       "county": "Clay",
       "countyFips": "047",
       "createdDate": "2026-10-03T00:00:00.000Z",
-      "daysOnMarket": 76,
+      "daysOnMarket": 77,
       "formattedAddress": "1325 Nw 47th St, Kansas City, MO 64116",
       "history": {
         "2026-10-02": {
-          "daysOnMarket": 76,
+          "daysOnMarket": 77,
           "event": "Sale Listing",
           "listedDate": "2026-10-02T00:00:00.000Z",
           "listingType": "Standard",
@@ -176,7 +176,7 @@
         "fee": 112
       },
       "id": "1325-Nw-47th-St,-Kansas-City,-MO-64116",
-      "lastSeenDate": "2026-12-16T07:29:36.916Z",
+      "lastSeenDate": "2026-12-17T08:23:41.170Z",
       "latitude": 39.17801,
       "listedDate": "2026-10-02T00:00:00.000Z",
       "listingAgent": {
@@ -214,7 +214,7 @@
       "county": "Clay",
       "countyFips": "047",
       "createdDate": "2025-01-24T00:00:00.000Z",
-      "daysOnMarket": 54,
+      "daysOnMarket": 55,
       "formattedAddress": "217 Nw 43rd St, Kansas City, MO 64116",
       "history": {
         "2025-01-23": {
@@ -234,7 +234,7 @@
           "removedDate": "2026-07-26T00:00:00.000Z"
         },
         "2026-10-24": {
-          "daysOnMarket": 54,
+          "daysOnMarket": 55,
           "event": "Sale Listing",
           "listedDate": "2026-10-24T00:00:00.000Z",
           "listingType": "Standard",
@@ -243,7 +243,7 @@
         }
       },
       "id": "217-Nw-43rd-St,-Kansas-City,-MO-64116",
-      "lastSeenDate": "2026-12-16T07:29:36.795Z",
+      "lastSeenDate": "2026-12-17T07:53:20.082Z",
       "latitude": 39.17135,
       "listedDate": "2026-10-24T00:00:00.000Z",
       "listingAgent": {
@@ -280,7 +280,7 @@
       "county": "Clay",
       "countyFips": "047",
       "createdDate": "2026-10-10T00:00:00.000Z",
-      "daysOnMarket": 14,
+      "daysOnMarket": 15,
       "formattedAddress": "4121 N Briarcliff Rd, Kansas City, MO 64116",
       "history": {
         "2026-10-09": {
@@ -292,7 +292,7 @@
           "removedDate": "2026-11-25T00:00:00.000Z"
         },
         "2026-12-03": {
-          "daysOnMarket": 14,
+          "daysOnMarket": 15,
           "event": "Sale Listing",
           "listedDate": "2026-12-03T00:00:00.000Z",
           "listingType": "Standard",
@@ -301,7 +301,7 @@
         }
       },
       "id": "4121-N-Briarcliff-Rd,-Kansas-City,-MO-64116",
-      "lastSeenDate": "2026-12-16T05:04:54.864Z",
+      "lastSeenDate": "2026-12-17T06:06:05.651Z",
       "latitude": 39.169812,
       "listedDate": "2026-12-03T00:00:00.000Z",
       "listingAgent": {
@@ -339,11 +339,11 @@
       "county": "Clay",
       "countyFips": "047",
       "createdDate": "2026-12-11T00:00:00.000Z",
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "formattedAddress": "4205 N Hickory Ln, Kansas City, MO 64116",
       "history": {
         "2026-12-10": {
-          "daysOnMarket": 7,
+          "daysOnMarket": 8,
           "event": "Sale Listing",
           "listedDate": "2026-12-10T00:00:00.000Z",
           "listingType": "Standard",
@@ -352,7 +352,7 @@
         }
       },
       "id": "4205-N-Hickory-Ln,-Kansas-City,-MO-64116",
-      "lastSeenDate": "2026-12-16T05:04:54.827Z",
+      "lastSeenDate": "2026-12-17T06:06:05.556Z",
       "latitude": 39.17062,
       "listedDate": "2026-12-10T00:00:00.000Z",
       "listingAgent": {
@@ -390,7 +390,7 @@
       "county": "Clay",
       "countyFips": "047",
       "createdDate": "2024-01-17T00:00:00.000Z",
-      "daysOnMarket": 162,
+      "daysOnMarket": 163,
       "formattedAddress": "4321 Nw Briarcliff Ln, Kansas City, MO 64116",
       "history": {
         "2024-10-17": {
@@ -402,7 +402,7 @@
           "removedDate": "2025-01-10T00:00:00.000Z"
         },
         "2026-07-08": {
-          "daysOnMarket": 162,
+          "daysOnMarket": 163,
           "event": "Sale Listing",
           "listedDate": "2026-07-08T00:00:00.000Z",
           "listingType": "Standard",
@@ -414,7 +414,7 @@
         "fee": 25
       },
       "id": "4321-Nw-Briarcliff-Ln,-Kansas-City,-MO-64116",
-      "lastSeenDate": "2026-12-16T08:32:52.109Z",
+      "lastSeenDate": "2026-12-17T08:47:16.639Z",
       "latitude": 39.172516,
       "listedDate": "2026-07-08T00:00:00.000Z",
       "listingAgent": {
@@ -452,11 +452,11 @@
       "county": "Clay",
       "countyFips": "047",
       "createdDate": "2026-10-23T00:00:00.000Z",
-      "daysOnMarket": 56,
+      "daysOnMarket": 57,
       "formattedAddress": "505 Nw 41st St, Kansas City, MO 64116",
       "history": {
         "2026-10-22": {
-          "daysOnMarket": 56,
+          "daysOnMarket": 57,
           "event": "Sale Listing",
           "listedDate": "2026-10-22T00:00:00.000Z",
           "listingType": "Standard",
@@ -465,7 +465,7 @@
         }
       },
       "id": "505-Nw-41st-St,-Kansas-City,-MO-64116",
-      "lastSeenDate": "2026-12-16T07:29:36.789Z",
+      "lastSeenDate": "2026-12-17T07:53:20.075Z",
       "latitude": 39.168057,
       "listedDate": "2026-10-22T00:00:00.000Z",
       "listingAgent": {
@@ -504,15 +504,15 @@
       "county": "Clay",
       "countyFips": "047",
       "createdDate": "2026-10-18T00:00:00.000Z",
-      "daysOnMarket": 61,
+      "daysOnMarket": 62,
       "formattedAddress": "719 White Oak Ln, Gladstone, MO 64116",
       "history": {
         "2026-10-17": {
-          "daysOnMarket": 61,
+          "daysOnMarket": 62,
           "event": "Sale Listing",
           "listedDate": "2026-10-17T00:00:00.000Z",
           "listingType": "Standard",
-          "price": 625000,
+          "price": 619000,
           "removedDate": null
         }
       },
@@ -520,7 +520,7 @@
         "fee": 42
       },
       "id": "719-White-Oak-Ln,-Gladstone,-MO-64116",
-      "lastSeenDate": "2026-12-16T07:29:36.806Z",
+      "lastSeenDate": "2026-12-17T07:53:20.104Z",
       "latitude": 39.177689,
       "listedDate": "2026-10-17T00:00:00.000Z",
       "listingAgent": {
@@ -538,7 +538,7 @@
       "lotSize": 14810,
       "mlsName": "Heartland",
       "mlsNumber": "2646985",
-      "price": 625000,
+      "price": 619000,
       "propertyType": "Single Family",
       "removedDate": null,
       "squareFootage": 3613,
@@ -549,5 +549,5 @@
       "zipCode": "64116"
     }
   },
-  "updated": "2026-12-16T21:35:51.237176+00:00"
+  "updated": "2026-12-17T18:15:41.821261+00:00"
 }
